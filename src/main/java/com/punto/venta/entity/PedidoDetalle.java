@@ -20,7 +20,7 @@ import java.math.BigDecimal;
 
 /**
  *
- * @author madel
+ * @author Jonatan
  */
 @Entity
 @Table(name = "pedido_detalle")

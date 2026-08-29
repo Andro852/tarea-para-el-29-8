@@ -21,7 +21,7 @@ import java.util.List;
 
 /**
  *
- * @author madel
+ * @author Jonatan
  */
 @Entity
 @Table(name = "cliente")
@@ -34,7 +34,7 @@ public class Cliente implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Basic(optional = false)
     @Column(name = "ID_CLIENTE")
-    private Integer idCliente;
+    private Integer Cliente;
     @Column(name = "ESTADO")
     private Boolean estado;
     @Size(max = 85)

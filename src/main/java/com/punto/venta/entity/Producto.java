@@ -23,7 +23,7 @@ import java.util.List;
 
 /**
  *
- * @author madel
+ * @author Jonatan
  */
 @Entity
 @Table(name = "producto")

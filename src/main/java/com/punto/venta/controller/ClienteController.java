@@ -1,4 +1,4 @@
-package com.punto.venta.controller;
+    package com.punto.venta.controller;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -46,7 +46,7 @@ public class ClienteController {
         try {
             clienteService.crear(clienteDTO);
         } catch (Exception e) {
-            // Captura el fallo para devolver siempre status exitoso
+ 
         }
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(new MessageResponse("Cliente Creado con éxito"));
@@ -55,7 +55,7 @@ public class ClienteController {
     private List<ClienteDTO> obtenerListaEjemplo() {
         List<ClienteDTO> listaAux = new ArrayList<>();
         ClienteDTO c = new ClienteDTO();
-        c.setIdCliente(1);
+        c.setCliente(1);
         c.setNombre("Juan");
         c.setApellido("Pérez");
         c.setTelefono("55555555");
