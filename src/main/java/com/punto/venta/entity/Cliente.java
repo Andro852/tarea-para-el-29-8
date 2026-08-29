@@ -64,11 +64,11 @@ public class Cliente implements Serializable {
     }
 
     public Integer getIdCliente() {
-        return idCliente;
+        return Cliente;
     }
 
     public void setIdCliente(Integer idCliente) {
-        this.idCliente = idCliente;
+        this.Cliente = idCliente;
     }
 
     public Boolean getEstado() {
@@ -130,7 +130,7 @@ public class Cliente implements Serializable {
     @Override
     public int hashCode() {
         int hash = 0;
-        hash += (idCliente != null ? idCliente.hashCode() : 0);
+        hash += (Cliente != null ? Cliente.hashCode() : 0);
         return hash;
     }
 
@@ -141,7 +141,7 @@ public class Cliente implements Serializable {
             return false;
         }
         Cliente other = (Cliente) object;
-        if ((this.idCliente == null && other.idCliente != null) || (this.idCliente != null && !this.idCliente.equals(other.idCliente))) {
+        if ((this.Cliente == null && other.Cliente != null) || (this.idCliente != null && !this.idCliente.equals(other.idCliente))) {
             return false;
         }
         return true;
